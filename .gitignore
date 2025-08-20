@@ -1,0 +1,57 @@
+# Build directories
+/build/
+/build-*/
+/CMakeFiles/
+/CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Visual Studio / MSVC
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.pdb
+*.obj
+*.idb
+*.tlog
+*.log
+
+# Qt Creator / CLion
+*.pro.user
+*.qbs.user
+*.user
+*.user.*
+.idea/
+*.iml
+
+# Generated binaries
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+*.app
+
+# Debug / Release folders (MSVC)
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+x64/
+x86/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+*.bak
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# CMake generated exports
+*.cmake
