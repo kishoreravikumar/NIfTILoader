@@ -34,6 +34,9 @@ cmake -S . -B build \
 
 # Build
 cmake --build build --config Release
+
+#install VTK
+cmake --install build --prefix C:\VTK
 ```
 
 Open the project in **Qt Creator** and select the matching MSVC Kit if you prefer an IDE workflow.
