@@ -30,7 +30,8 @@ A minimal Qt Widgets desktop application that uses **VTK** to load and visualize
 ```bash
 # Configure
 cmake -S . -B build \
-  -D CMAKE_PREFIX_PATH="C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6;C:/VTK/lib/cmake/vtk-9.5"
+  -D CMAKE_PREFIX_PATH="C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6;C:/VTK/lib/cmake/vtk-9.5" \
+  -D VTK_DIR="C:/VTK/lib/cmake/vtk-9.5"
 
 # Build
 cmake --build build --config Release
